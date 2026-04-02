@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    text-align: center;
+
+    /* 🔥 Background Image */
+    background: url("/static/bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    /* 🔥 Optional dark overlay (better visibility) */
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: darken;
+
+    height: 100vh;
+}
+
+h1 {
+    margin-top: 40px;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+/* Container */
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    gap: 30px;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+/* 🔥 Glass Card (UNCHANGED) */
+.box {
+    padding: 40px;
+    border-radius: 20px;
+    cursor: pointer;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    transition: all 0.3s ease;
+}
+
+/* 🔥 Hover Effect (UNCHANGED) */
+.box:hover {
+    transform: translateY(-10px) scale(1.05);
+    background: rgba(0, 255, 255, 0.2);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+}
+
+/* Remove link styling */
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 500;
+}

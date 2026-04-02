@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI CV Project</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>AI Computer Vision Dashboard</h1>
+
+<div class="container">
+    <div class="box" onclick="startFeature('/hand')">Hand Tracking AR UI</div>
+    <div class="box" onclick="startFeature('/face')">Face Emotion Persona</div>
+    <div class="box" onclick="startFeature('/mirror')">MirrorCloneFX</div>
+    <div class="box" onclick="startFeature('/air')">Air Swipe Controller</div>
+</div>
+
+<script>
+function startFeature(route) {
+    fetch(route)
+    .then(res => res.text())
+    .then(data => console.log(data))
+    .catch(err => console.error(err));
+}
+</script>
+
+</body>
+</html>
